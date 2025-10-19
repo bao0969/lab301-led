@@ -1,0 +1,26 @@
+:root { --bg:#0b1020; --panel:#121a2e; --line:#1e2741; --text:#e7ecf7; --muted:#aab3c5; }
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 system-ui,Segoe UI,Roboto}
+.wrap{min-height:100vh}
+.top{display:flex;gap:8px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line);background:#0f1528}
+.top .title{font-weight:600}
+.top .right{margin-left:auto;display:flex;gap:6px;align-items:center}
+input{padding:8px 10px;border-radius:8px;border:1px solid #2a355a;background:#0d1427;color:var(--text)}
+button{border:1px solid #2a355a;background:#101a32;color:var(--text);padding:8px 10px;border-radius:8px;cursor:pointer}
+button:hover{border-color:#36538e}
+.ok{background:#12351f;border-color:#215c3a} .warn{background:#3a1b16;border-color:#6a3529}
+.grid{max-width:1100px;margin:auto;padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.card h2{margin:0;padding:10px 12px;border-bottom:1px solid var(--line);font-size:14px}
+.card .body{padding:12px}
+label{display:block;margin:6px 0 4px;color:var(--muted);font-size:12px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.actions.compact{margin:0}
+.tableWrap{overflow:auto;margin-top:8px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:8px;border-bottom:1px solid var(--line);text-align:left}
+code{background:#0d1427;padding:1px 4px;border-radius:4px;border:1px solid #253055}
+.pill{display:inline-block;padding:2px 8px;border-radius:999px;border:1px solid #2a355a}
+.muted{color:var(--muted);text-align:center}
+.toast{position:fixed;right:14px;bottom:14px;background:#0d1427;border:1px solid #2a355a;padding:10px 12px;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+@media (max-width:900px){.grid{grid-template-columns:1fr}}
